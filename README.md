@@ -1,4 +1,4 @@
-# EagerTAP — pipeline
+# EagerTAP
 
 A compile-time splitter for IFTTT filter code. Given a filter, it decides which
 statements may run at the **service** and which must run at the **TAP**, and
