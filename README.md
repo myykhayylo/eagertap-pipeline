@@ -55,8 +55,8 @@ capture($t6)
 ## Layout
 
 ```
-src/        one file per stage; no stage imports another
-catalogs/   src.json, lib.json, act.json — the service, library and action catalogs
+src/        one file per pipeline stage
+catalogs/   src.json, lib.json, act.json, namely the service, library and action catalogs.
 tools/      the CLI, the pipeline driver and the Graphviz emitters
 Dataset.js    dataset of 330 applets (duplicated applets removed)
 ```
