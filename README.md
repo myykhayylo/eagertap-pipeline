@@ -58,4 +58,5 @@ capture($t6)
 src/        one file per stage; no stage imports another
 catalogs/   src.json, lib.json, act.json — the service, library and action catalogs
 tools/      the CLI, the pipeline driver and the Graphviz emitters
+dataset/    dataset of 330 applets (duplicated applets removed)
 ```
