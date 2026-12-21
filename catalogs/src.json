@@ -1,0 +1,1479 @@
+{
+  "Trakt": {
+    "term": [
+      "Trakt"
+    ],
+    "attributes": [
+      {
+        "name": "watchedEpisode",
+        "kind": "object",
+        "children": [
+          {
+            "name": "ShowId",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ShowTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EpisodeId",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EpisodeSeason",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EpisodeNumber",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EpisodeTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WatchedAt",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "watchedMovie",
+        "kind": "object",
+        "children": [
+          {
+            "name": "MovieId",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WatchedAt",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "mostWatchedMovies",
+        "kind": "array",
+        "children": [
+          {
+            "name": "MovieId",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieYear",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MoviePlays",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LastWatchedAt",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "recommendedMovies",
+        "kind": "array",
+        "children": [
+          {
+            "name": "MovieId",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieYear",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieDescription",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieTrailer",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieGenre",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MovieCertification",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "recommendedShows",
+        "kind": "array",
+        "children": [
+          {
+            "name": "ID",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Title",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Year",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Description",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "FirstAired",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Trailer",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Rating",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Genres",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "NumberOfEpisodes",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Status",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "showDetailedInformation",
+        "kind": "array",
+        "children": [
+          {
+            "name": "ID",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Title",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Year",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Description",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "FirstAired",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Trailer",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Rating",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Genres",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "NumberOfEpisodes",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Status",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Meta": {
+    "term": [
+      "TAP"
+    ],
+    "attributes": [
+      {
+        "name": "currentUserTime",
+        "kind": "object",
+        "children": []
+      },
+      {
+        "name": "triggerTime",
+        "kind": "object",
+        "children": []
+      },
+      {
+        "name": "previousTriggerTime",
+        "kind": "object",
+        "children": []
+      }
+    ]
+  },
+  "Strava": {
+    "term": [
+      "Strava"
+    ],
+    "attributes": [
+      {
+        "name": "newActivityByYou",
+        "kind": "object",
+        "children": [
+          {
+            "name": "CreatedAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ActivityType",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Name",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "DistanceMeters",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ElapsedTime",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ElapsedTimeInSeconds",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LinkToActivity",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "RouteMapImageUrl",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Twitter": {
+    "term": [
+      "Twitter"
+    ],
+    "attributes": [
+      {
+        "name": "newTweetFromSearch",
+        "kind": "object",
+        "children": [
+          {
+            "name": "UserName",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "newFollower",
+        "kind": "object",
+        "children": [
+          {
+            "name": "FollowerCount",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "newTweetByYou",
+        "kind": "object",
+        "children": [
+          {
+            "name": "UserName",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Text",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LinkToTweet",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CreatedAt",
+            "kind": "object",
+            "children": []
+          },
+          {
+            "name": "TweetEmbedCode",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Monzo": {
+    "term": ["Monzo"],
+    "attributes": [
+      {
+        "name": "cardPurchase",
+        "kind": "object",
+        "children": [
+          {
+            "name": "AccountCurrencyCode",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LocalCurrencyCode",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "AmountInAccountCurrency",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MerchantName",
+            "kind": "string",
+            "children": []
+
+          },
+          {
+            "name": "MerchantAddress",
+            "kind": "string",
+            "children": []
+
+          }
+        ]
+      }
+    ]
+  },
+  "Weather": { 
+    "term": [
+      "Weather"
+    ],
+    "attributes": [
+      {
+        "name": "currentWeather",
+        "kind": "array",
+        "children": [
+          {
+            "name": "SunriseAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "SunsetAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentTempFahrenheit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentTempCelsius",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentCondition",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentConditionImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "TodaysConditionImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "TodaysCondition",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "HighTempFahrenheit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "HighTempCelsius",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LowTempFahrenheit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LowTempCelsius",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "UvIndex",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Humidity",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WindSpeedMph",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WindSpeedKph",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WindDirection",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PollenCount",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "currentWeatherAtTime",
+        "kind": "object",
+        "children": [
+          {
+            "name": "SunriseAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "SunsetAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentTempFahrenheit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentTempCelsius",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentCondition",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CurrentConditionImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "TodaysConditionImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "TodaysCondition",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "HighTempFahrenheit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "HighTempCelsius",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LowTempFahrenheit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LowTempCelsius",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "UvIndex",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Humidity",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WindSpeedMph",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WindSpeedKph",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "WindDirection",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PollenCount",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "EspnNews": {
+    "term": [
+      "EspnNews"
+    ],
+    "attributes": [
+      {
+        "name": "newPostOnEspnInTopHeadlines2192a89",
+        "kind": "object",
+        "children": [
+          {
+            "name": "EntryTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryPublished",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryAuthor",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryContent",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryImageUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryPublished",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "GoogleCalendar": {
+    "term": [
+      "GoogleCalendar"
+    ],
+    "attributes": [
+      {
+        "name": "anyEventStarts",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Title",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Description",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Where",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Starts",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Ends",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EventUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "VideoCallUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EventType",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Ecobee": {
+    "term": [
+      "Ecobee"
+    ],
+    "attributes": [
+      {
+        "name": "motionDetected",
+        "kind": "object",
+        "children": [
+          {
+            "name": "EventType",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Pocket": {
+    "term": [
+      "Pocket"
+    ],
+    "attributes": [
+      {
+        "name": "newTaggedItemPocket",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Url",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "AirMonitor": {
+    "term": [
+      "AirMonitor"
+    ],
+    "attributes": [
+      {
+        "name": "r2NewRecord",
+        "kind": "object",
+        "children": [
+          {
+            "name": "FineParticulateMatter",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "DoNote": {
+    "term": [
+      "DoNote"
+    ],
+    "attributes": [
+      {
+        "name": "doNoteNewCommandCommon",
+        "kind": "object",
+        "children": [
+          {
+            "name": "NoteText",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "NoteTextImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ShareURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Latitude",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Longitude",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LocationMapURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LocationMapImageURL",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Feed": {
+    "term": [
+      "Feed"
+    ],
+    "attributes": [
+      {
+        "name": "newFeedItem",
+        "kind": "object",
+        "children": [
+          {
+            "name": "EntryContent",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "EntryTitle",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "newFeedItemMatches",
+        "kind": "object",
+        "children": [
+          {
+            "name": "EntryAuthor",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Feedly": {
+    "term": [
+      "Feedly"
+    ],
+    "attributes": [
+      {
+        "name": "newEntryMarkedSaveForLaterFeedly",
+        "kind": "object",
+        "children": [
+          {
+            "name": "ArticleContent",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleCategories",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "SourceURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleFirstImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticlePublishedAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "SourceTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleTitle",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "SourceFeedURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CreatedAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleFirstHighlight",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleFirstComment",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleEngagement",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleAuthor",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleEngagementRate",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticlePersonalBoards",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ArticleTeamBoards",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Todoist": {
+    "term": [
+      "Todoist"
+    ],
+    "attributes": [
+      {
+        "name": "newTaskCreated",
+        "kind": "object",
+        "children": [
+          {
+            "name": "TaskContent",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "TaskDescription",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LinkToTask",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Project",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Labels",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Priority",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CreatedAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "DueDate",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Section",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Reddit": {
+    "term": [
+      "Reddit"
+    ],
+    "attributes": [
+      {
+        "name": "newSaveByYouReddit",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Title",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Content",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ContentHTML",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PostURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Subreddit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Author",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PostedAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MediaUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "VideoUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MediaType",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "newHotPostInSubreddit",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Title",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Content",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ContentHTML",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PostURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Subreddit",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Author",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PostedAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MediaUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "VideoUrl",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MediaType",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+   "AndroidPhone": {
+    "term": [
+      "AndroidPhone"
+    ],
+    "attributes": [
+      {
+        "name": "missAPhoneCall",
+        "kind": "object",
+        "children": [
+          {
+            "name": "ContactName",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "OccurredAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "FromNumber",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "DeviceName",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+
+  "Kaiterra": {
+    "term": [ "Kaiterra"],
+    "attributes": [
+      {
+        "name": "lasereggAqi",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Aqi",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+      "LinkMyPet": {
+    "term": ["LinkMyPet"],
+    "attributes": [
+      {
+        "name": "collarInfo",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Battery",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Temperature",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PetName",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "CreatedAt",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+        "DoCamera": {
+    "term": ["DoCamera"],
+    "attributes": [
+      {
+        "name": "doCameraNewPhoto",
+        "kind": "object",
+        "children": [
+          {
+            "name": "TemporaryPublicPhotoURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "PublicPhotoURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "ShareURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Latitude",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Longitude",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LocationMapURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "LocationMapImageURL",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "OccurredAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "Caption",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+    "Tuxmailer": {
+    "term": [
+      "Tuxmailer"
+    ],
+    "attributes": [
+      {
+        "name": "emailValidate",
+        "kind": "array",
+        "children": [
+          {
+            "name": "IsEmailValid",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+    "Netatmo": {
+    "term": [
+      "Netatmo"
+    ],
+    "attributes": [
+      {
+        "name": "rainTodayAmount",
+        "kind": "object",
+        "children": [
+          {
+            "name": "DeviceName",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MeasuredAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MeasuredRainfallIn",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MeasuredRainfallMM",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "rainYesterdayAmount",
+        "kind": "object",
+        "children": [
+          {
+            "name": "DeviceName",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MeasuredAt",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MeasuredRainfallIn",
+            "kind": "string",
+            "children": []
+          },
+          {
+            "name": "MeasuredRainfallMM",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Beeminder": {
+    "term": [
+      "Beeminder"
+    ],
+    "attributes": [
+      {
+        "name": "datapointAdded",
+        "kind": "object",
+        "children": [
+          {
+            "name": "DatapointValue",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Updraft": {
+    "term": [
+      "Updraft"
+    ],
+    "attributes": [
+      {
+        "name": "signalTrigger",
+        "kind": "object",
+        "children": [
+          {
+            "name": "TrendDirection",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Email": {
+    "term": [
+      "Email"
+    ],
+    "attributes": [
+      {
+        "name": "sendIftttAnEmailTagged",
+        "kind": "object",
+        "children": [
+          {
+            "name": "Body",
+            "kind": "string",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "Irobot": {
+  "term": ["Irobot"],
+  "attributes": [
+    { "name": "getCurrentStatus", "kind": "array", "children": [
+      { "name": "CurrentStatus",        "kind": "string", "children": [] },
+      { "name": "NextScheduledMission", "kind": "string", "children": [] }
+    ]}
+  ]
+},
+"Npr": {
+  "term": ["Npr"],
+  "attributes": [
+    { "name": "newsStoryPublished", "kind": "object", "children": [
+      { "name": "StoryTitle",   "kind": "string", "children": [] },
+      { "name": "StoryExcerpt", "kind": "string", "children": [] },
+      { "name": "StoryURL",     "kind": "string", "children": [] },
+      { "name": "Category",     "kind": "string", "children": [] },
+      { "name": "PublishedAt",  "kind": "string", "children": [] }
+    ]}
+  ]
+},
+"Youtube": {
+  "term": ["Youtube"],
+  "attributes": [
+    { "name": "newSuperchat", "kind": "object", "children": [
+      {"name": "ColorTier", "kind": "string", "children": [] }
+    ]}
+  ]
+},
+"Roostermoney":{
+  "term": ["Roostermoney"],
+  "attributes": [
+    { "name": "cardSpend", "kind": "object", "children": [
+      {"name": "SpendAmountDecimal", "kind": "string", "children": [] }
+    ]}
+  ]
+  },
+  "Telegram":{
+  "term": ["Telegram"],
+  "attributes": [
+    { "name": "newPmTextFilter", "kind": "object", "children": [
+      {"name": "Text", "kind": "string", "children": [] }
+    ]}
+  ]
+  },
+  "Netro":{
+  "term": ["Netro"],
+  "attributes": [
+    { "name": "sensorData", "kind": "object", "children": [
+      {"name": "Moisture", "kind": "string", "children": [] },
+      {"name": "Sunlight", "kind": "string", "children": [] },
+      {"name": "Fahrenheit", "kind": "string", "children": [] },
+      {"name": "Celsius", "kind": "string", "children": [] }
+
+    ]},
+    { "name": "moisture", "kind": "object", "children": [
+      {"name": "Device", "kind": "string", "children": [] },
+      {"name": "Zone", "kind": "string", "children": [] },
+      {"name": "Moisture", "kind": "string", "children": [] }
+    ]}
+  ]
+}
+}

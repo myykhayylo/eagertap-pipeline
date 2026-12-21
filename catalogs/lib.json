@@ -1,0 +1,673 @@
+{
+  "moment/0": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+  "String/1": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  }, 
+  "Math.pow/2": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+    "Math.round/1": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+   "moment/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "newObject", "reachable": [] },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "object", "fields": [] },
+      "written": {}
+    }
+  },
+     "moment/3": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "newObject", "reachable": [1] },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "object", "fields": [] },
+      "written": {}
+    }
+  },
+    "hour/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+    "day/1": { "origin": { "label": { "arg": 1 }, "writes": {} },
+             "duplicable": true,
+             "alias": { "result": { "clause": "scalar" }, "writes": {}, "reads": [1] },
+             "shape": { "result": { "kind": "number" }, "written": {} } },
+   "format/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+  "format/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+  "indexOf/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+  "trim/1": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+  "Number/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    }, 
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+  "parseFloat/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+    "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+  "Math.floor/1": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+    "Math.abs/1": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "number"},
+      "written": {}
+    }
+  },
+    "isAfter/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1, 2]
+    },
+    "shape": {
+      "result": { "kind": "boolean" },
+      "written": {}
+    }
+  },
+  "isBefore/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1, 2]
+    },
+    "shape": {
+      "result": { "kind": "boolean" },
+      "written": {}
+    }
+  },
+"split/2": {
+  "origin": { "label": { "default": true }, "writes": {} },
+  "duplicable": true,
+  "alias": { "result": { "clause": "newObject", "reachable": [] }, "writes": {}, "reads": [1] },
+  "shape": { "result": { "kind": "array", "element": { "kind": "string" } }, "written": {} }
+},
+"split/3": {
+  "origin": { "label": { "default": true }, "writes": {} },
+  "duplicable": true,
+  "alias": { "result": { "clause": "newObject", "reachable": [] }, "writes": {}, "reads": [1] },
+  "shape": { "result": { "kind": "array", "element": { "kind": "string" } }, "written": {} }
+},
+  "slice/2": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+"slice/3": {
+  "origin": { "label": { "default": true }, "writes": {} },
+  "duplicable": true,
+  "alias": { "result": { "clause": "newObject", "reachable": [1] }, "writes": {}, "reads": [1] },
+  "shape": { "result": { "kind": "array", "element": { "elementShapeOf": 1 } }, "written": {} }
+},
+  "concat/3": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+  "hour/2": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+  "push/2": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+    "Date.parse/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": false,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+    "replace/3": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar"},
+      "writes": { },
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+    "utc/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "sameAs", "position": 1 },
+      "writes": { "1": [] },
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "shapeOf": 1 },
+      "written": {}
+    }
+  },
+    "toLowerCase/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+    "toUpperCase/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+  "lastIndexOf/3": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+    "substr/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+  "substr/3": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+  "lastIndexOf/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+    "parseInt/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+    "parseInt/2": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1,2]
+    },
+    "shape": {
+      "result": { "kind": "number" },
+      "written": {}
+    }
+  },
+  "toString/1": {
+    "origin": {
+      "label": { "arg": 1 },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": [1]
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+  "weekday/1": {
+      "origin": { "label": { "arg": 1 }, "writes": {} },
+      "duplicable": true,
+      "alias": { "result": { "clause": "scalar" }, "writes": {}, "reads": [1] },
+      "shape": { "result": { "kind": "number" }, "written": {} }
+    },
+    "weekday/2": {
+      "origin": { "label": { "default": true }, "writes": { "1": { "default": true } } },
+      "duplicable": false,
+      "alias": { "result": { "clause": "sameAs", "position": 1 }, "writes": { "1": [] }, "reads": [2] },
+      "shape": { "result": { "shapeOf": 1 }, "written": { "1": { "shapeOf": 1 } } }
+    },
+    "minute/1": {
+      "origin": { "label": { "default": true }, "writes": { } },
+      "duplicable": false,
+      "alias": { "result": { "clause": "scalar" }, "writes": { }, "reads": [1] },
+      "shape": { "result": { "kind": "number" }, "written": {} }
+    },
+      "getDay/1": {
+      "origin": { "label": { "default": true }, "writes": { } },
+      "duplicable": false,
+      "alias": { "result": { "clause": "scalar" }, "writes": { }, "reads": [1] },
+      "shape": { "result": { "kind": "number" }, "written": {} }
+    },
+    "Date/1": {
+      "origin": { "label": { "arg": 1 }, "writes": {} },
+      "duplicable": false,
+      "alias": { "result": { "clause": "newObject", "reachable": [] }, "writes": {}, "reads": [1] },
+      "shape": { "result": { "kind": "object", "fields": [] }, "written": {} }
+    },
+      "length/1": {
+      "origin": { "label": { "arg": 1 }, "writes": {} },
+      "duplicable": false,
+      "alias": { "result": { "clause": "scalar" }, "writes": {}, "reads": [1] },
+      "shape": { "result": { "kind": "number", "fields": [] }, "written": {} }
+    },
+    "Date/0": {
+      "origin": { "label": { "default": true }, "writes": {} },
+      "duplicable": false,
+      "alias": { "result": { "clause": "newObject", "reachable": [] }, "writes": {}, "reads": [] },
+      "shape": { "result": { "kind": "object", "fields": [] }, "written": {} }
+    },
+    "isoWeekday/1": {
+      "origin": { "label": { "default": true }, "writes": {} },
+      "duplicable": false,
+      "alias": { "result": { "clause": "scalar" }, "writes": {}, "reads": [] },
+      "shape": { "result": { "kind": "number", "fields": [] }, "written": {} }
+    },
+    "search/2": {
+      "origin": { "label": { "default": true }, "writes": {} },
+      "duplicable": false,
+      "alias": { "result": { "clause": "scalar" }, "writes": {}, "reads": [] },
+      "shape": { "result": { "kind": "number", "fields": [] }, "written": {} }
+    },
+    "substring/2": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+      "substring/3": {
+    "origin": {
+      "label": { "default": true },
+      "writes": {}
+    },
+    "duplicable": true,
+    "alias": {
+      "result": { "clause": "scalar" },
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": { "kind": "string" },
+      "written": {}
+    }
+  },
+    "add/3": {
+    "origin": {
+      "label": null,
+      "writes": {}
+    },
+    "duplicable": null,
+    "alias": {
+      "result": null,
+      "writes": {},
+      "reads": []
+    },
+    "shape": {
+      "result": null,
+      "written": {}
+    }
+  },
+  "Math.random/0": {
+  "origin": { "label": { "default": true }, "writes": {} },
+  "duplicable": false,
+  "alias":  { "result": { "clause": "scalar" }, "writes": {}, "reads": [] },
+  "shape":  { "result": { "kind": "number" }, "written": {} }
+},
+  "Math.ceil/1": {
+  "origin": { "label": { "default": true }, "writes": {} },
+  "duplicable": false,
+  "alias":  { "result": { "clause": "scalar" }, "writes": {}, "reads": [] },
+  "shape":  { "result": { "kind": "number" }, "written": {} }
+},
+"toFixed/2": {
+  "origin": { "label": { "default": true }, "writes": {} },
+  "duplicable": true,
+  "alias":  { "result": { "clause": "scalar" }, "writes": {}, "reads": [] },
+  "shape":  { "result": { "kind": "string" }, "written": {} }
+}
+    
+}
