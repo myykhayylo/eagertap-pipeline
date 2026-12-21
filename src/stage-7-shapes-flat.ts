@@ -11,22 +11,6 @@
 //
 // Input:  the CFG (Step 1), pt (Step 3), and the catalog's shape parts.
 // Output: Sh_in / Sh_out : Node → Var → Shape, and Sh(s) per site.
-//
-// THIS IS NOT TYPE INFERENCE, and the difference is the merge. A type system joins two
-// branches to what is true of BOTH, so `number ⊔ string` is "neither" — opaque. Here a shape
-// is a PRICE: at a merge the value is one of the two, never both, so the price of the merge
-// is the WORSE of the two prices. `number ⊔ string = string`, `string ⊔ array = array`.
-//
-// The domain is therefore a TOTAL ORDER, induced by ONE number, `size`, which is also what
-// Network charges. The join is a maximum, not a unification.
-//
-// ONE CONSEQUENCE WORTH KNOWING. With every object at the same price, two different object
-// shapes always TIE, so their join is settled by the canonical tie-break rather than by
-// weight. The surviving shape is then the lexicographically smaller one, which is arbitrary
-// with respect to which FIELDS it carries; a later `get` of a field the survivor does not
-// declare yields `opaque`. In the full version the heavier object survives, which tends to
-// carry more fields. Where this bites is the join over the sites a reference may lead to,
-// which field-insensitive points-to makes wide.
 
 import { lib as catalogLib, src as catalogSrc } from './catalog.js';
 import type {
